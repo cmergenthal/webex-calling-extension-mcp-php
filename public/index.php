@@ -33,7 +33,7 @@ $webexBaseUrl = getenv('WEBEX_API_BASE_URL') ?: ($config['webex']['base_url'] ??
 $tokenServiceUrl = getenv('WEBEX_TOKEN_SERVICE_URL') ?: ($config['webex']['token_service']['url'] ?? '');
 $tokenServiceHeader = getenv('WEBEX_TOKEN_SERVICE_HEADER') ?: ($config['webex']['token_service']['header'] ?? 'x-token-passphrase');
 $tokenServicePassphrase = getenv('WEBEX_TOKEN_SERVICE_PASSPHRASE') ?: ($config['webex']['token_service']['passphrase'] ?? '');
-$tokenServiceName = getenv('WEBEX_TOKEN_SERVICE_NAME') ?: ($config['webex']['token_service']['name'] ?? 'sampleTwo');
+$tokenServiceName = getenv('WEBEX_TOKEN_SERVICE_NAME') ?: ($config['webex']['token_service']['name'] ?? '');
 $httpClient = new HttpJsonClient();
 
 if (is_string($webexAccessToken) && trim($webexAccessToken) === '' && is_string($tokenServiceUrl) && trim($tokenServiceUrl) !== '') {

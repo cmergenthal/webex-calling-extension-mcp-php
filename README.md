@@ -91,6 +91,8 @@ Then fill in the tokens there.
 
 The included `config.example.php` provides the token service settings. Copy it to `config.php`, set your MCP server token, and configure either a direct Webex access token or your token service URL, passphrase, and token name. The local `config.php` is ignored by Git to keep credentials out of the repository.
 
+Keep deployment URLs, token names, access tokens, and passphrases in environment variables or the ignored local configuration. The example values are placeholders; replace them before deployment. Local configuration variants and backups, `.env` files, logs, and private key files are also ignored. Never force-add files containing credentials.
+
 ## Suggested Webex scopes
 
 From the current Webex developer documentation, you will typically need:
